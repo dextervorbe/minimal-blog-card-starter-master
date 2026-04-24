@@ -1,68 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link
-      rel="icon"
-      href="resources/favicon.ico"
-      type="image/x-icon"
-      sizes="96x96"
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>devChallenges.io | Minimal Blog Card</title>
+  <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
 
-    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
-    <style>
-      @import url("https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap");
+  <title>devChallenges.io | Minimal Blog Card</title>
 
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
+  <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap");
 
-      body {
-        font-family: "Sora", sans-serif;
-        background: #fafaf9;
-        color: #20293a;
-      }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-      .author-info {
-        font-size: 14px;
-        text-align: center;
-        margin-top: 16px;
-        color: rgb(55, 65, 81);
-      }
+    body {
+      font-family: "Sora", sans-serif;
+      background: #fafaf9;
+      color: #20293a;
+    }
 
-      .author-info a {
-        text-decoration: none;
-      }
-    </style>
-  </head>
-  <body>
+    .page {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
 
-    <main class="page">
-      <article class="card">
-        <img src="resources/Cactus.jpg" alt="article image" class="card-image" />
+    .card {
+      width: 368px;
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow:
+        0 4px 6px rgba(17, 23, 41, 0.06),
+        0 12px 24px rgba(17, 23, 41, 0.1),
+        0 24px 48px rgba(17, 23, 41, 0.14);
+      overflow: hidden;
+    }
 
-        <div class="card-content">
-          <span class="tag">Design</span>
+    .card-image {
+      width: calc(100% - 32px);
+      display: block;
+      margin: 16px;
+      border-radius: 10px;
+    }
 
-          <h1 class="title">Embracing Minimalism</h1>
+    .card-content {
+      padding: 0 16px;
+    }
 
-          <p class="description">
-            From minimalist sculptures to minimalist paintings, this blog will
-            inspire you to appreciate the beauty that lies in simplicity.
-          </p>
-        </div>
-        <hr class="divider" />
+    .tag {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #f2eafd;
+      color: #7c19ee;
+      font-size: 0.625rem;
+      /* 10px */
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
 
-        <p class="author">Annie Spratt</p>
-      </article>
-    </main>
-    <!-- Design
+    .title {
+      font-size: 1.125rem;
+      /* 18px */
+      margin-bottom: 10px;
+    }
+
+    .description {
+      font-size: 0.875rem;
+      /* 14px */
+      color: #6c727f;
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+
+    .divider {
+      border: 0;
+      border-top: 1px solid #e5eaf0;
+    }
+
+    .author {
+      font-size: 0.75rem;
+      /* 12px */
+      color: #6c727f;
+      padding: 18px 16px;
+    }
+
+    .author-info {
+      font-size: 14px;
+      text-align: center;
+      margin-top: 16px;
+      color: rgb(55, 65, 81);
+    }
+
+    .author-info a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="page">
+    <article class="card">
+      <img src="resources/Cactus.jpg" alt="article image" class="card-image" />
+
+      <div class="card-content">
+        <span class="tag">Design</span>
+
+        <h1 class="title">Embracing Minimalism</h1>
+
+        <p class="description">
+          From minimalist sculptures to minimalist paintings, this blog will
+          inspire you to appreciate the beauty that lies in simplicity.
+        </p>
+      </div>
+      <hr class="divider" />
+
+      <p class="author">Annie Spratt</p>
+    </article>
+  </main>
+  <!-- Design
 
   Embracing Minimalism
 
@@ -70,11 +134,10 @@
 
   Annie Spratt -->
 
-    <div class="author-info">
-      Coded by <a href="#">Your Name Here</a> | Challenge by
-      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
-        >devChallenges.io</a
-      >.
-    </div>
-  </body>
+  <div class="author-info">
+    Coded by <a href="#">Your Name Here</a> | Challenge by
+    <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.
+  </div>
+</body>
+
 </html>
